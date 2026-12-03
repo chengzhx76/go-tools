@@ -222,7 +222,7 @@ func NotBlankSlice(strs []string, err error) error {
 }
 
 func IsNil(str any, err error) error {
-	if util.IsNil(str) {
+	if !util.IsNil(str) {
 		return err
 	}
 	return nil
